@@ -16,4 +16,5 @@ If your team spends 5+ hours a week on the same boring task, I can probably auto
 - [Versatile AI website](https://github.com/Unmesh-Gohel/versatile-ai): Next.js site with AI chat and CRM sync
 
 **Work with me:** [versatileaisolutions.com](https://www.versatileaisolutions.com)
+
 **Connect:** [LinkedIn](https://www.linkedin.com/in/unmesh-gohel-496044a0)
